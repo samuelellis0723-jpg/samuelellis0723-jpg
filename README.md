@@ -20,7 +20,7 @@ Construyo software, automatizaciones y herramientas inteligentes.
 
 ### Tecnologías y herramientas
 
-![Technologies](https://skillicons.dev/icons?i=react,vite,nodejs,express,postgres,mysql,supabase,threejs,docker,linux,git)
+![Technologies](https://skillicons.dev/icons?i=react,vite,nodejs,express,postgres,mysql,supabase,threejs,docker,linux,git,obsidian)
 
 </div>
 
