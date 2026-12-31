@@ -4,44 +4,54 @@
 
 **Full Stack Developer**
 
-Desarrollo web · Backend · Automatización · Inteligencia artificial
+Construyo software, automatizaciones y herramientas inteligentes.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/samuel-ellis-143b9942b)
-[![GitHub](https://img.shields.io/badge/GitHub-Repositorios-181717?style=flat&logo=github)](https://github.com/samuelellis0723-jpg)
+[LinkedIn](https://www.linkedin.com/in/samuel-ellis-143b9942b) · [GitHub](https://github.com/samuelellis0723-jpg) · [Contacto](mailto:samuelellis2307@gmail.com)
 
 </div>
 
 ---
+
+<div align="center">
 
 ### Lenguajes
 
-<div align="center">
+![Languages](https://skillicons.dev/icons?i=rust,js,python,html,css,bash)
 
-![Languages](https://skillicons.dev/icons?i=js,rust,python,html,css,bash,postgres)
+### Tecnologías y herramientas
 
-</div>
-
-### Tecnologías
-
-<div align="center">
-
-![Stack](https://skillicons.dev/icons?i=react,vite,nodejs,express,tailwind,mysql,supabase,docker,git,linux)
+![Technologies](https://skillicons.dev/icons?i=react,vite,nodejs,express,postgres,mysql,supabase,threejs,docker,linux,git)
 
 </div>
 
-### Proyectos
+---
 
-| Proyecto | Enfoque |
-|:--|:--|
-| [**Alfret**](https://github.com/samuelellis0723-jpg/Alfret) | Asistente de IA para escritorio · En desarrollo |
-| [**SecureVault**](https://github.com/samuelellis0723-jpg/SecureVault) | Bóveda web segura · Rust, React, PostgreSQL |
-| [**SEM**](https://github.com/samuelellis0723-jpg/SEM) | Plataforma de gestión · React, Node.js, PostgreSQL |
-| [**Salud Móvil**](https://github.com/samuelellis0723-jpg/salud-movil) | Herramientas Android desde Linux · Python, ADB |
+### Proyectos destacados
+
+**[Alfred](https://github.com/samuelellis0723-jpg/Alfret)**  
+Asistente personal de voz bilingüe (español e inglés), desarrollado principalmente en Rust. Integra voz local y offline, frontend PWA con React, escenario 3D, enrutamiento entre proveedores LLM, memoria Markdown y controles de seguridad. Incluye una arquitectura preparada para un nodo Android conectado mediante Tailscale.
+
+<sub>Rust · React · JavaScript · CSS · Vite · Three.js · ONNX · SQLite</sub>
+
+**[SecureVault](https://github.com/samuelellis0723-jpg/SecureVault)**  
+Bóveda web de información privada con backend Rust, frontend React y PostgreSQL. Diseñada con autenticación reforzada, cifrado y controles de seguridad.
+
+<sub>Rust · React · JavaScript · PostgreSQL · Docker</sub>
+
+**[SEM](https://github.com/samuelellis0723-jpg/SEM)**  
+Plataforma web y PWA para la gestión de gimnasios, entrenadores y organizaciones, con API, comunicación en tiempo real e integración de agentes de IA.
+
+<sub>JavaScript · React · Node.js · Express · PostgreSQL · Supabase</sub>
+
+**[Salud Móvil](https://github.com/samuelellis0723-jpg/salud-movil)**  
+Herramientas locales para diagnosticar y administrar dispositivos Android desde Linux mediante ADB, con operaciones controladas y reversibles.
+
+<sub>Python · ADB · Linux · JavaScript</sub>
 
 ---
 
 <div align="center">
 
-*Aprendiendo, construyendo y mejorando un proyecto a la vez.*
+*Diseño, desarrollo y aprendizaje continuo.*
 
 </div>
